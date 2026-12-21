@@ -1,80 +1,82 @@
-# majia-huiyuan · Membership Ops Playbook <!-- plain-ok -->
+# Membership Data Advisor · Majia Free Edition (`majia-huiyuan`)
 
-[![Skill Version](https://img.shields.io/badge/skill-v1.5.0-blue)](./SKILL.md)
+[![Skill Version](https://img.shields.io/badge/skill-v2.0.0-blue)](./SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-huiyuan)](https://skills.sh/maojiebc/majia-huiyuan)
-[![Release](https://img.shields.io/github/v/release/maojiebc/majia-huiyuan?label=release&color=success)](https://github.com/maojiebc/majia-huiyuan/releases)
-[![Quality](https://github.com/maojiebc/majia-huiyuan/actions/workflows/quality.yml/badge.svg)](https://github.com/maojiebc/majia-huiyuan/actions/workflows/quality.yml)
-[![AI Agent Friendly](https://img.shields.io/badge/AI_Agent-friendly-1abc9c)](./AGENTS.md)
+[![中文说明](https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1abc9c)](./README.md)
 
-> **会员运营 · 马甲实战版** (Membership Ops — Majia's Field Edition) — a complete, auditable, adaptable reference system for chain-store membership data. Modeled on a fictional coffee chain: **55 logical datasets, 25 ETL pipelines, 12 dashboards, plus a ~3,100-line field-tested formula playbook**. <!-- plain-ok -->
->
-> All data is simulated — unrelated to any real company. MIT licensed: personal, corporate, commercial use, all fine.
+> **Align metric definitions before spending a single cent on coupons.**
+> A zero-friction AI skill for chain catering and retail founders, membership operators, and data analysts. Plain-language explanations first, explicit caliber options second, and portable SQL snippets third. All sample figures are simulated; MIT licensed.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/maojiebc/majia-huiyuan/main/docs/architecture.png" width="440" alt="majia-huiyuan v1.4.1 architecture: three assets, five warehouse layers, ten consulting jobs, and boundaries with majia-siyu for execution content and majia-guanyuan for platform tooling"/>
-</p>
-
-**English README ↓ · [中文说明](./README.md)**
+**English Overview ↓ · [中文完整说明](./README.md)**
 
 ---
 
-## What it is
+## 🧭 Free vs. Full Edition Comparison
 
-Membership operations has a no-man's-land: how fields are defined, how calibers are calculated, how dashboards are built. Business folks think it's a tech detail; data folks think it's business trivia; the few who know both treat it as their rice bowl. So this knowledge lives scattered in people's heads and locked in company intranets — and vanishes when they leave.
-
-This repo is the reference nobody publishes — a **showroom**. A show home teaches renovation better than a bare shell: you may not copy it wholesale, but every wall and every pipe is visible.
-
-## Three assets (all inside the skill folder)
-
-| Asset | Where | What |
+| Capability | 会员数据顾问 · 马甲实战丨免费版 (`v2.0.0`, Free) | 会员数据顾问 · 马甲实战丨完整版 (WorkBuddy Exclusive · `¥9/month`) |
 |---|---|---|
-| **Showroom** | `数据集/` `ETL/` `看板/` `清单/` | Simulated reference platform: 55 logical datasets (DIM/DWD/DWS/ADS/DQC/param), 25 ETLs, 12 role dashboards. Corrected logic lives in `ETL/逻辑SQL/` and `ETL/公共口径/`; raw platform JSON remains the historical workshop snapshot. |
-| **Formula playbook** | `公式库/` | 10 volumes (~3,100 lines), distilled from real field experience (anonymized): standard SQL for repurchase / RFM / redemption / retention, a field dictionary, NULL tri-state traps, DWD wide-table paradigms, a 39-ETL catalog, and a white-box NBA task-pool model (task generation → dispatch → touch → recovery). |
-| **Methodology transcript** | `分享/区域运营的一天/` | Award-winning live-talk write-up (34 illustrated slides): pain points → AI runs a 5-step action chain, human decides → trust quartet → three demo cases → adoption FAQ. |
+| **Best for** | Instant metric alignment, portable SQL snippets, and 3-minute pre-launch campaign checks | Building a 5-layer membership data warehouse from scratch, generating production DDLs/ETLs, and running automated monthly executive/store audits |
+| **Core Metric Definitions & SQL** | ✅ **12 Core Chain Membership Metric Cards** (registrations, active buyers, cross-day vs. same-day repurchase, cohort retention, dormancy/churn, customer value tiering (RFM), coupon redemption, stored-value accounting, penetration, order average, delivery-to-store migration, attribution guardrails) | ✅ 16 field-level metric cards + **11-volume (~3,400-line) field-tested formula library (65+ SQL templates)** |
+| **Campaign Data Basis** | ✅ **5-Step Campaign Quick-Check Card** (Who → When → Incentive → Dispatch → Recovery, including direct vs. high-franchise store execution differences) | ✅ **White-Box Next-Best-Action Store Task Pool** (9 task types, anti-fatigue arbitration SQL, 3-rate recovery, 48h bad-review rescue) |
+| **Warehouse Schemas & DDLs** | Minimum viable 3-table starter guidance | ✅ **55 logical tables + 866-column bilingual field contract + 4-dialect DDLs (Spark / MySQL / PostgreSQL / ClickHouse)** |
+| **ETL Pipelines & Dashboards** | — | ✅ **25 end-to-end ETL SQL pipelines + 3 unique order attribution bridges + 12 role-based dashboard blueprints** |
+| **Persistent Brand Memory & Monthly Audit** | — | ✅ **Workspace Brand Caliber Profile** (`.majia-huiyuan/brand-profile.json`) + **19-Invariant Monthly Health-Check Pipeline (CEO 1-pager + peer-benchmarked store red/yellow/green scorecard)** |
+| **How to Get** | Free via GitHub / ClawHub / SkillHub | **Open Tencent WorkBuddy → Skill Market (技能市场) → Search `会员数据顾问 · 马甲实战丨完整版` to subscribe** |
 
-## As an Agent Skill
+---
 
-This repo is also an **Agent Skill** ([SKILL.md](./SKILL.md) at the root). Install it into any SKILL.md-compatible agent (Claude Code / OpenClaw / Codex / WorkBuddy) and it becomes an on-call **membership-data consultant** for ten kinds of jobs: caliber & formula Q&A, **the data basis behind membership ops actions** (win-back, frequency lift, churn alerts, task dispatch — who to target, when, with what incentive, and how to measure recovery), **CDP & tag-system design** (OneID identity resolution, audience selection, externalized tag rules), membership data architecture design from zero, gap diagnosis, DDL generation, role-based dashboard planning, data-quality troubleshooting, methodology training, and full replication onto Guandata BI.
+## ✨ What Ships in the Free Edition
 
-For WorkBuddy, use the dedicated [single-expert packaging guide](./workbuddy/README.md). It builds a self-contained ZIP with platform metadata, a review-ready avatar, and contract checks while keeping this repository as the only knowledge source.
+1. **[12 Core Chain Membership Metric Cards](./references/core-12-metrics-cards.md)** — Plain-language definitions, recommended caliber options, tri-state member ID hygiene (`NULL` / blank / literal `'null'`), right-censored cohort rules, stored-value principal vs. balance reconciliation, and standard SQL snippets.
+2. **[5-Step Single-Campaign Quick-Check Framework](./references/campaign-5step-quick-check.md)** — A pre-flight checklist covering target & anti-fatigue exclusions, inflection timing, margin-safe coupon thresholds, direct vs. high-franchise store execution rules, and holdout-honest recovery measurement (no incremental claims without a randomized control group).
+
+---
+
+## 🚀 Quick Install
 
 ```bash
+# ClawHub / OpenClaw
 clawhub install majia-huiyuan
+openclaw skills install majia-huiyuan
+
+# GitHub CLI (gh 2.90+)
 gh skill install maojiebc/majia-huiyuan majia-huiyuan --agent claude-code --scope user
+
+# Manual clone
 git clone https://github.com/maojiebc/majia-huiyuan.git ~/.claude/skills/majia-huiyuan
 ```
 
-## Data notice (read first)
+---
 
-- **All data is programmatically simulated**, unrelated to any real company; personal identifiers are masked (e.g. `156****0925`).
-- Up to 200 simulated rows per table (parameter and naturally small tables keep their actual sample size); full scale (80k members, 1.29M orders) is noted in each structure-definition file.
-- Structures, fields, and calibers are citable; **numbers must never be used as real business data**.
-- SQL dialect is Spark 3.4 — mind function differences on other engines.
-- v1.5.0 adds executable verification. Spark 3.4.4 local mode has executed 25 documented ETLs (147 materialized nodes) plus public SQL on small synthetic fixtures. All outputs are nonempty, clean acceptance has 19 zero checks, key-field Python differentials and 14 known answers pass. Separate adverse fixtures intentionally trigger future-fact and SCD2-overlap checks. This remains a reference example requiring validation against your own data and controls.
-- `*/原始JSON/` and `看板/页面JSON/` are historical v1.4.0 workshop snapshots and do not contain the v1.4.1 logic or field corrections; they are not drop-in import bundles.
-- The [field contract](清单/字段契约.csv) now covers all 55 tables and 866 fields with types, bilingual names, nullable flags and logical grain. Historical exports remain available. [DDL](DDL/README.md) supports four dialects; 55 English-named Spark persistent tables have been created, strictly loaded and read back. Other engines were parse-tested only; Spark SessionCatalog rejects Chinese persistent table names even when quoted.
-- [16 metric cards](口径卡片/README.md) explain denominators, windows, sources and gaps. The task funnel has three rates. Missing member IDs (SQL NULL, empty/whitespace strings, and case-insensitive literal null) are excluded from member metrics, profiles, tasks and member-based attribution; their orders remain in total sales.
+## ⚠️ Simulated Data Notice
 
-## Sibling project
+All numerical examples and sample thresholds are programmatically simulated for illustration only. Metric structures, checklists, and SQL templates are freely reusable, but simulated figures must never be cited as real industry benchmarks.
 
-| Project | Relationship |
+For the full 55-table warehouse, 4-dialect DDLs, 25 ETL pipelines, and monthly 19-invariant health-check reports, open **Tencent WorkBuddy → Skill Market → search `会员数据顾问 · 马甲实战丨完整版`** (`¥9/month`).
+
+## 📋 Version History
+
+- **v2.0.0** (2026-12-22): Refactored into the standardized **会员数据顾问 · 马甲实战丨免费版** (`Membership Data Advisor · Majia Free Edition`) with the 12 Core Metric Cards and 5-Step Campaign Quick-Check framework; full 55-table warehouse, 4-dialect DDLs, 11-volume formula library, and monthly health-check pipeline ship in WorkBuddy `会员数据顾问 · 马甲实战丨完整版`.
+- Full history: [CHANGELOG.md](./CHANGELOG.md).
+
+## 👤 Author / Contact
+
+**Majia (@maojiebc)** · 超级马甲 (Super Majia)
+
+If this skill helps you, find me on any of these channels — happy to chat about field experience, take feature requests, hear bug reports, or trade notes on user operations / data platforms / BI engineering work:
+
+| Channel | Link |
 |---|---|
-| [majia-siyu](https://github.com/maojiebc/majia-siyu-team) | Private-domain **execution content**: Moments copy, broadcasts, welcome scripts, community engagement, and whole-funnel diagnosis. Two halves of the same action: the data basis (who / when / incentive / dispatch / recovery) stays here, the scripts and content live there. |
-| [majia-guanyuan](https://github.com/maojiebc/majia-guanyuan) | Guandata BI field-gain-layer skill. **Tools & pitfall handbooks there, data & formulas here.** |
+| 📧 Email | [m9224@163.com](mailto:m9224@163.com) |
+| 🐙 GitHub | [github.com/maojiebc](https://github.com/maojiebc) |
+| 🪝 ClawHub | [clawhub.ai/p/maojiebc](https://clawhub.ai/p/maojiebc) |
+| 🐦 X | [@2majia](https://x.com/2majia) |
+| 📕 Xiaohongshu | [Super Majia](https://xhslink.com/m/4fQMJeHHWKC) |
+| 📰 WeChat Official Account | [超级马甲](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzY5NzIzODk2NA==#wechat_redirect) |
 
-## Version History
+> Built from 14 years of user-operations work + Guandata BI production work + 60+ verified ETL write operations in production.
 
-- **v1.5.0** (2026-10-12): Spark local synthetic execution, key-field differentials, a 55-table contract with bilingual names and four DDL dialects, and 16 metric cards.
-- **v1.4.5** (2026-09-14): Valid registrations, coupon cohorts, observation windows, incentive costs and stored-value events; simulated examples stay separate from verified outcomes.
-- **v1.4.4** (2026-09-07): Practical entry scenarios and reproducible WorkBuddy packaging.
+## License
 
-Full history: [CHANGELOG](https://github.com/maojiebc/majia-huiyuan/blob/main/CHANGELOG.md).
-
-## 👤 Author
-
-**Majia (@maojiebc)** · 超级马甲 · 14 years in user operations, a "translator between data and operations" in chain restaurants.
-
-📧 [m9224@163.com](mailto:m9224@163.com) · 🐙 [github.com/maojiebc](https://github.com/maojiebc) · 🐦 [@maojiebc](https://x.com/maojiebc)
-
-> Pitfalls you've stepped in and lessons you've drawn aren't private property — they're collective wisdom.
+[MIT](./LICENSE) © Majia (`@maojiebc`)

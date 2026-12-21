@@ -1,28 +1,24 @@
 {
   "$schema": "https://json.schemastore.org/skill-manifest",
   "name": "majia-huiyuan",
-  "displayName": "会员运营 · 马甲实战版",
-  "version": "1.5.0",
-  "description": "Membership data consultant for metric definitions, RFM, segmentation and audience selection, CDP/OneID identity resolution, repurchase and retention formulas, SQL/DDL, warehouse layers, field dictionaries, data quality, and dashboards. Also owns the data basis behind membership ops actions (win-back, frequency lift, churn alerts, task dispatch): who to target, when, with what incentive, and how to measure recovery. Execution content (Moments copy, broadcasts, welcome scripts, WeCom actions) and whole-funnel private-domain diagnosis go to majia-siyu — two halves of the same action. All values are simulated; SQL and structures are reference examples that require validation before production use.",
+  "displayName": "会员数据顾问 · 马甲实战丨免费版",
+  "displayNameEn": "Membership Data Advisor · Majia Free Edition",
+  "version": "2.0.0",
+  "description": "Zero-threshold membership metric caliber advisor for chain catering & retail (Free Edition): 12 core membership metric cards with plain-language definitions, caliber options, and portable SQL snippets, plus a 5-step single-campaign quick-check framework covering direct vs. high-franchise store execution. Full 55-table warehouse, 4-dialect DDLs, 25 ETL pipelines, and monthly 19-invariant health-check reports are available in WorkBuddy (会员数据顾问 · 马甲实战丨完整版). All sample numbers are simulated.",
   "license": "MIT",
-  "author": "maojiebc",
+  "author": "超级马甲 / maojiebc",
   "homepage": "https://github.com/maojiebc/majia-huiyuan",
   "repository": "https://github.com/maojiebc/majia-huiyuan",
   "keywords": [
     "membership",
     "crm",
-    "cdp",
-    "bi",
-    "data-warehouse",
-    "restaurant",
     "retail",
+    "restaurant",
     "rfm",
-    "segmentation",
     "repurchase",
-    "nba-engine",
-    "guandata",
+    "retention",
+    "sql",
     "chinese",
-    "agent-skill",
-    "llm-friendly"
+    "agent-skill"
   ]
 }
