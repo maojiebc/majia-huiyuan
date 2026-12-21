@@ -1,5 +1,9 @@
 # 版本记录
 
+## v2.0.3 · 2026-12-22
+
+- 全系品牌展示名统一精简为 **`会员数据顾问 · 马甲实战Free`**（英文 **`Membership Data Advisor · Majia Free`**），对应 WorkBuddy 付费版统一为 **`会员数据顾问 · 马甲实战Pro`**（英文 **`Membership Data Advisor · Majia Pro`**），同步更新五大精品 Skill 互链矩阵与权威索引 `llms.txt`。
+
 ## v2.0.2 · 2026-12-22
 
 - 全面升级痛点诊断与双版选型转化体系：
