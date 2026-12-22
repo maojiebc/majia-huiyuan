@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="sqClip"><rect width="512" height="512" rx="114"/></clipPath>
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <filter id="dropC" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E2028" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#sqClip)">
+    <rect width="512" height="512" fill="url(#bgC)"/>
+    <rect x="402" y="86" width="22" height="22" rx="6" fill="#DF6B16"/>
+    
+        <g filter="url(#dropC)">
+          <path d="M 136 338 L 256 402 L 376 338" fill="none" stroke="#FDE3C8" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 124 282 L 256 352 L 388 282" fill="none" stroke="#DF6B16" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="184,116 328,116 384,186 256,298 128,186" fill="#261D17" stroke-linejoin="round"/>
+          <polygon points="202,134 310,134 348,182 256,182 164,182" fill="#F6F3EC" opacity="0.16"/>
+          <polygon points="256,182 348,182 256,268" fill="#DF6B16" opacity="0.85"/>
+        </g>
+    <rect x="1.5" y="1.5" width="509" height="509" rx="112.5" fill="none" stroke="#DFDBD0" stroke-width="3"/>
+  </g>
+</svg>

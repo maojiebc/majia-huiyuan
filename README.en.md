@@ -1,5 +1,7 @@
 # [Majia Field-Tested / 马甲实战] Membership Data Advisor · Majia Free (`majia-huiyuan`)
 
+<p><img src="assets/icon-squircle.svg" alt="会员数据顾问 · 马甲实战Free" width="80"></p>
+
 [![Skill Version](https://img.shields.io/badge/skill-v2.0.3-blue)](./SKILL.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 [![skills.sh](https://skills.sh/b/maojiebc/majia-huiyuan)](https://skills.sh/maojiebc/majia-huiyuan)
